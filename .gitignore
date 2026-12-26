@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+node_modules/
+*.pyc
+*.db*
+*.sqlite*
+*.log
+*.pem
+*.key
+uploads/
+storage/
+sessions/
+backups/
